@@ -16,7 +16,7 @@ export const App = () => (
     </div>
     <h1>Vite + Preact</h1>
     <div class="card">
-      <button type="button" onClick={() => count.value += 1}>
+      <button type="button" onClick={() => (count.value += 1)}>
         count is {count.value}
       </button>
       <p>
